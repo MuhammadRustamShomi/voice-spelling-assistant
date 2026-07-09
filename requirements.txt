@@ -1,0 +1,7 @@
+google-genai>=1.0.0
+SpeechRecognition>=3.10
+pyaudio>=0.2.13
+customtkinter>=5.2
+python-dotenv>=1.0
+keyboard>=0.13        # optional: F8 global hotkey
+pyttsx3>=2.90         # optional: offline text-to-speech
